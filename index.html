@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWAH AI Assistant</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        .endpoint {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #4CAF50;
+        }
+        .endpoint h3 {
+            margin: 0 0 10px 0;
+            color: #4CAF50;
+        }
+        .endpoint p {
+            margin: 5px 0;
+            font-size: 0.9em;
+        }
+        .test-btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .test-btn:hover {
+            background: #45a049;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .status.success {
+            background: rgba(76, 175, 80, 0.2);
+            border: 1px solid #4CAF50;
+        }
+        .status.error {
+            background: rgba(244, 67, 54, 0.2);
+            border: 1px solid #f44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 SWAH AI Assistant</h1>
+        <p style="text-align: center; font-size: 1.2em; margin-bottom: 30px;">
+            Your AI-powered sales assistant for SWAH rice products
+        </p>
+
+        <div class="endpoint">
+            <h3>🏥 Health Check</h3>
+            <p><strong>Endpoint:</strong> <code>/health</code></p>
+            <p><strong>Description:</strong> Check if the service is running</p>
+            <button class="test-btn" onclick="testHealth()">Test Health</button>
+            <div id="health-status"></div>
+        </div>
+
+        <div class="endpoint">
+            <h3>🤖 API Test</h3>
+            <p><strong>Endpoint:</strong> <code>/api/test</code></p>
+            <p><strong>Description:</strong> Test the AI connection</p>
+            <button class="test-btn" onclick="testAPI()">Test API</button>
+            <div id="api-status"></div>
+        </div>
+
+        <div class="endpoint">
+            <h3>💬 Chat API</h3>
+            <p><strong>Endpoint:</strong> <code>/api/chat</code></p>
+            <p><strong>Description:</strong> Main chat interface</p>
+            <a href="/widget/widget.html" class="test-btn">Open Widget</a>
+        </div>
+
+        <div class="endpoint">
+            <h3>📱 Widget</h3>
+            <p><strong>Endpoint:</strong> <code>/widget/widget.html</code></p>
+            <p><strong>Description:</strong> Interactive chat widget</p>
+            <a href="/widget/widget.html" class="test-btn">View Widget</a>
+        </div>
+
+        <div style="margin-top: 40px; text-align: center; padding: 20px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
+            <h3>🔧 Integration</h3>
+            <p>To integrate this widget into your website, add this script:</p>
+            <code style="background: rgba(0, 0, 0, 0.3); padding: 10px; border-radius: 5px; display: block; margin: 10px 0;">
+                &lt;script src="https://your-site.netlify.app/widget/swah-widget.js"&gt;&lt;/script&gt;
+            </code>
+        </div>
+    </div>
+
+    <script>
+        async function testHealth() {
+            const statusDiv = document.getElementById('health-status');
+            statusDiv.innerHTML = '<div class="status">Testing...</div>';
+            
+            try {
+                const response = await fetch('/health');
+                const data = await response.json();
+                
+                if (response.ok) {
+                    statusDiv.innerHTML = `<div class="status success">✅ Health Check Passed<br>Status: ${data.status}<br>Time: ${data.timestamp}</div>`;
+                } else {
+                    statusDiv.innerHTML = `<div class="status error">❌ Health Check Failed<br>Error: ${data.error || 'Unknown error'}</div>`;
+                }
+            } catch (error) {
+                statusDiv.innerHTML = `<div class="status error">❌ Health Check Failed<br>Error: ${error.message}</div>`;
+            }
+        }
+
+        async function testAPI() {
+            const statusDiv = document.getElementById('api-status');
+            statusDiv.innerHTML = '<div class="status">Testing...</div>';
+            
+            try {
+                const response = await fetch('/api/test');
+                const data = await response.json();
+                
+                if (response.ok) {
+                    statusDiv.innerHTML = `<div class="status success">✅ API Test Passed<br>Response: ${data.response}<br>Time: ${data.timestamp}</div>`;
+                } else {
+                    statusDiv.innerHTML = `<div class="status error">❌ API Test Failed<br>Error: ${data.error || 'Unknown error'}</div>`;
+                }
+            } catch (error) {
+                statusDiv.innerHTML = `<div class="status error">❌ API Test Failed<br>Error: ${error.message}</div>`;
+            }
+        }
+
+        // Auto-test health on page load
+        window.onload = function() {
+            testHealth();
+        };
+    </script>
+</body>
+</html>

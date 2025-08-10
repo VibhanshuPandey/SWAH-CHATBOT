@@ -1,0 +1,40 @@
+[build]
+  command = "npm install"
+  publish = "."
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+# Serve static files directly
+[[redirects]]
+  from = "/widget/*"
+  to = "/widget/:splat"
+  status = 200
+
+# Simple test route
+[[redirects]]
+  from = "/simple"
+  to = "/.netlify/functions/simple"
+  status = 200
+
+# API routes
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Health check
+[[redirects]]
+  from = "/health"
+  to = "/.netlify/functions/health"
+  status = 200
+
+# Root and other routes
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/app"
+  status = 200
+
+[functions]
+  node_bundler = "esbuild"

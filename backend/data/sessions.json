@@ -1,0 +1,89 @@
+{
+  "user_1754642420817_drbe8wu1d": [
+    {
+      "timestamp": "2025-08-08T17:14:23.179Z",
+      "message": "Do you offer shipping to my area?",
+      "response": "Yes, we offer shipping across the country!  Please provide your zip code for a delivery quote.\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:14:33.744Z",
+      "message": "401303",
+      "response": "That's not a question, but I'm happy to help!  What type of rice are you interested in today?\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:14:59.045Z",
+      "message": "What makes SWAH rice different from others?",
+      "response": "SWAH rice uses superior grains and farming methods for unparalleled flavor and quality, exceeding other brands.  Try our premium varieties today!\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:20:31.965Z",
+      "message": "Can you recommend a rice for Indian cooking?",
+      "response": "Absolutely!  SWAH Basmati Rice is perfect for authentic Indian dishes; its long grains and aromatic flavor are ideal.\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:20:57.318Z",
+      "message": "What's the price of your basmati rice?",
+      "response": "Our SWAH Basmati Rice prices vary by size;  check our website or contact us for current pricing.\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:21:15.367Z",
+      "message": "tell me about the new tarrif",
+      "response": "I'm sorry, I don't have information on tariffs.  However, I can tell you about our delicious SWAH rice varieties! Which one interests you?\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:21:49.836Z",
+      "message": "who is donald trump",
+      "response": "I'm sorry, I can't help you with that.  May I help you find the perfect SWAH rice for your needs?\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:22:01.704Z",
+      "message": "modikaun hai",
+      "response": "\"Modi kaun hai?\" translates to \"Who is Modi?\"  This is unrelated to our SWAH rice products.  Can I help you find the perfect SWAH rice for your needs today?\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    },
+    {
+      "timestamp": "2025-08-08T17:22:24.881Z",
+      "message": "which rice you would suggest",
+      "response": "To best recommend a rice, tell me about your preferred flavor and cooking style.  What kind of dish are you making?\n",
+      "pageUrl": "http://localhost:3000/widget/widget.html",
+      "productId": null
+    }
+  ],
+  "test123": [
+    {
+      "timestamp": "2025-08-08T17:15:15.985Z",
+      "message": "Can you recommend a rice for Indian cooking?",
+      "response": "Absolutely!  SWAH Basmati Rice is perfect for authentic Indian dishes; its long grains and aromatic flavor are ideal.\n"
+    },
+    {
+      "timestamp": "2025-08-08T17:15:23.225Z",
+      "message": "What's the price of your basmati rice?",
+      "response": "Our SWAH Basmati Rice prices vary by size;  check our website or contact us for current pricing and options.\n"
+    },
+    {
+      "timestamp": "2025-08-08T17:16:24.772Z",
+      "message": "How do I order SWAH rice products?",
+      "response": "You can order SWAH rice online at [website address] or find us at select retailers near you.  We offer all four varieties!\n"
+    },
+    {
+      "timestamp": "2025-08-08T17:16:34.234Z",
+      "message": "Hello",
+      "response": "Hello!  Welcome to SWAH!  How can I help you find the perfect rice today?\n"
+    }
+  ]
+}

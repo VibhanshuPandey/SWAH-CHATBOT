@@ -1,0 +1,31 @@
+{
+  "name": "swah-ai-mvp",
+  "version": "1.0.0",
+  "description": "SWAH AI Assistant MVP for product and recipe queries",
+  "main": "backend/app.js",
+  "scripts": {
+    "start": "node backend/app.js",
+    "dev": "nodemon backend/app.js",
+    "test-api": "node test-api.js",
+    "test-gemini": "node test-gemini.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.1",
+    "serverless-http": "^3.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "swah",
+    "shopify",
+    "openai"
+  ],
+  "author": "SWAH AI Team",
+  "license": "MIT"
+}
