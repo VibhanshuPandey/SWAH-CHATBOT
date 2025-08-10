@@ -11,7 +11,7 @@ if not exist .env (
     copy env.example .env
     echo ✅ .env file created
     echo.
-    echo ⚠️  IMPORTANT: Please edit .env and add your Azure AI Foundation API key!
+    echo ⚠️  IMPORTANT: Please edit .env and add your Gemini API key!
     echo.
     pause
     exit /b 1
@@ -30,17 +30,16 @@ if %errorlevel% neq 0 (
 echo ✅ Dependencies installed
 
 echo.
-echo [3/4] Testing Azure AI Foundation connection...
-call npm run test-api
+echo [3/4] Testing Gemini API connection...
+call npm test
 if %errorlevel% neq 0 (
     echo.
     echo ❌ API connection failed!
     echo.
     echo 🔧 Troubleshooting steps:
-    echo 1. Check your Azure AI Foundation API key in .env file
-    echo 2. Verify the endpoint URL is correct
-    echo 3. Ensure the deployment name exists
-    echo 4. Check if you have proper permissions
+    echo 1. Check your Gemini API key in .env file
+    echo 2. Verify your Gemini API key is correct
+echo 3. Check if you have proper permissions
     echo.
     echo 📝 You can still start the server, but chat functionality may not work.
     echo.
