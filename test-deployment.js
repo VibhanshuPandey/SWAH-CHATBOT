@@ -10,7 +10,7 @@ app.use(express.json());
 app.get('/test', (req, res) => {
   res.json({
     status: 'success',
-    message: 'SWAH AI Assistant is working!',
+    message: 'SWAH AI Assistant with Gemini API is working!',
     timestamp: new Date().toISOString(),
     environment: process.env.NODE_ENV || 'development'
   });

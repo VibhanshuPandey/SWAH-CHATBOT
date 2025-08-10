@@ -68,7 +68,7 @@ async function testGeminiConnection() {
     console.log('🔧 Testing with hardcoded values...');
     
     // Use hardcoded values for testing
-    const testApiKey = 'AIzaSyDTDRLv0N5CVxSloIZyl8tF1TVQr-aplm0'; // Your actual Gemini API key
+    const testApiKey = 'your_gemini_api_key_here'; // Replace with your actual Gemini API key
     
     console.log(`Hardcoded API Key length: ${testApiKey.length}`);
     console.log('');

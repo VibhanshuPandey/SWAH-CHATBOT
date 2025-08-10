@@ -91,7 +91,7 @@ Make sure to set these in Railway dashboard:
 |----------|-------|-------------|
 | `NODE_ENV` | `production` | Environment mode |
 | `PORT` | `3000` | Server port |
-| `GEMINI_API_KEY` | `your_key_here` | Your Gemini API key |
+| `GEMINI_API_KEY` | `your_gemini_api_key_here` | Your Gemini API key |
 | `SESSION_STORE_PATH` | `backend/data/sessions.json` | Session storage path |
 
 ## 🧪 Testing Your Deployment

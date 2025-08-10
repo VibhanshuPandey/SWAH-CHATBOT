@@ -24,14 +24,14 @@ app.get('/health', (req, res) => {
 // API test endpoint
 app.get('/api/test', async (req, res) => {
   try {
-    const OpenAI = require('../../backend/services/openai');
-    const openai = new OpenAI();
+    const GeminiService = require('../../backend/services/openai');
+    const gemini = new GeminiService();
     
-    const testResponse = await openai.getChatCompletion("Hello! Please respond with 'SWAH AI Foundation connection successful!'");
+    const testResponse = await gemini.getChatCompletion("Hello! Please respond with 'SWAH AI Gemini connection successful!'");
     
     res.json({
       success: true,
-      message: 'Azure AI Foundation connection successful',
+      message: 'Gemini API connection successful',
       response: testResponse,
       timestamp: new Date().toISOString()
     });

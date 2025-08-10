@@ -3,7 +3,7 @@ const https = require('https');
 class GeminiService {
   constructor() {
     // Use environment variables or fallback to hardcoded values
-    this.apiKey = process.env.GEMINI_API_KEY || 'AIzaSyDTDRLv0N5CVxSloIZyl8tF1TVQr-aplm0';
+    this.apiKey = process.env.GEMINI_API_KEY || 'your_gemini_api_key_here';
     this.baseUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
     
     console.log('Using Gemini API configuration');

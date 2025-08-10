@@ -1,87 +1,159 @@
-# SWAH AI Assistant MVP
+# 🚀 SWAH AI Assistant
 
-A runnable MVP for the SWAH AI Assistant that can be embedded on the SWAH Shopify website and answer product & recipe queries.
+A Gemini-powered AI assistant for SWAH premium rice products, helping customers find the right products and make informed purchasing decisions.
 
-## Features
+## ✨ Features
 
-- **Backend**: Node.js Express server with OpenAI integration
-- **Knowledge Base**: Local markdown files for product and recipe information
-- **Frontend Widget**: Embeddable chat interface
-- **WhatsApp Integration**: Placeholder for Twilio webhook
-- **Session Storage**: User conversation persistence
+- **AI-Powered Chat**: Intelligent responses using Google's Gemini API
+- **Product Knowledge**: Comprehensive information about SWAH rice products
+- **Recipe Suggestions**: Cooking tips and recipe recommendations
+- **Sales Support**: Help customers choose the right products
+- **Easy Deployment**: Ready for Railway deployment
 
-## Setup
+## 🛠️ Tech Stack
 
-### Quick Start (Windows)
-Run the setup script:
-```bash
-setup.bat
-```
+- **Backend**: Node.js + Express
+- **AI**: Google Gemini API
+- **Deployment**: Railway
+- **Frontend**: HTML/CSS/JavaScript
 
-### Manual Setup
+## 🚀 Quick Start
 
-1. **Install dependencies:**
+### Prerequisites
+
+- Node.js (v18 or higher)
+- Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/VibhanshuPandey/SWAH-CHATBOT.git
+   cd SWAH-CHATBOT
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. **Configure environment:**
+3. **Set up environment variables**
    ```bash
-   copy env.example .env
+   cp env.example .env
    ```
-   Edit `.env` and add your Azure AI Foundation API key:
-   ```
-   AZURE_OPENAI_API_KEY=your_azure_api_key_here
+   
+   Edit `.env` and add your Gemini API key:
+   ```env
+   PORT=3000
+   GEMINI_API_KEY=your_gemini_api_key_here
+   SESSION_STORE_PATH=backend/data/sessions.json
    ```
 
-3. **Test API connection:**
+4. **Test the connection**
    ```bash
-   npm run test-api
+   npm test
    ```
 
-4. **Start the server:**
+5. **Start the server**
    ```bash
    npm start
    ```
 
-5. **Test the widget:**
-   Open `http://localhost:3000/widget/widget.html` in your browser
+## 🌐 API Endpoints
 
-## Testing
+- `GET /` - Main landing page
+- `GET /health` - Health check
+- `GET /api/test` - Test Gemini API connection
+- `POST /api/chat` - Chat with the AI assistant
+- `GET /widget/widget.html` - Embeddable widget
 
-- **Health Check:** `http://localhost:3000/health`
-- **API Test:** `http://localhost:3000/api/test`
-- **Widget Test:** `http://localhost:3000/widget/widget.html`
+## 🚂 Deploy to Railway
 
-## API Endpoints
+1. **Push to GitHub** (if not already done)
+2. **Go to [Railway](https://railway.app)**
+3. **Create new project** → "Deploy from GitHub repo"
+4. **Select your repository**
+5. **Add environment variables**:
+   - `NODE_ENV=production`
+   - `PORT=3000`
+   - `GEMINI_API_KEY=your_actual_api_key`
+   - `SESSION_STORE_PATH=backend/data/sessions.json`
+6. **Deploy!** 🎉
 
-- `POST /api/chat` - Main chat endpoint
-- `POST /api/twilio-webhook` - WhatsApp webhook (placeholder)
+## 📱 Widget Integration
 
-## Project Structure
+Embed the SWAH AI Assistant on any website:
 
-```
-swah-ai-mvp/
-├─ README.md
-├─ package.json
-├─ .env.example
-├─ backend/
-│  ├─ app.js
-│  ├─ routes/chat.js
-│  ├─ services/openai.js
-│  ├─ services/kb.js
-│  ├─ services/store.js
-│  ├─ twilio-webhook.js
-│  └─ data/
-│     ├─ kb/
-│     │  ├─ basmati.md
-│     │  └─ recipes.md
-│     └─ sessions.json
-└─ widget/
-   ├─ swah-widget.js
-   └─ widget.html
+```html
+<iframe src="https://your-app.railway.app/widget/widget.html" 
+        width="400" height="600" 
+        frameborder="0">
+</iframe>
 ```
 
-## Usage
+## 🧪 Testing
 
-The widget can be embedded on any website by including the `swah-widget.js` script and initializing the chat interface.
+Test the Gemini API connection:
+```bash
+npm test
+```
+
+Test the server locally:
+```bash
+npm run dev
+```
+
+## 📁 Project Structure
+
+```
+SWAH_AI/
+├── backend/
+│   ├── app.js              # Main server file
+│   ├── routes/             # API routes
+│   ├── services/           # AI and business logic
+│   └── data/              # Knowledge base and sessions
+├── widget/                # Embeddable widget
+├── netlify/               # Netlify functions (alternative deployment)
+├── railway.json           # Railway configuration
+├── package.json           # Dependencies and scripts
+└── env.example           # Environment variables template
+```
+
+## 🔧 Configuration
+
+### Environment Variables
+
+| Variable | Description | Required |
+|----------|-------------|----------|
+| `PORT` | Server port | No (default: 3000) |
+| `GEMINI_API_KEY` | Your Gemini API key | Yes |
+| `SESSION_STORE_PATH` | Session storage file | No |
+
+### Getting a Gemini API Key
+
+1. Visit [Google AI Studio](https://makersuite.google.com/app/apikey)
+2. Sign in with your Google account
+3. Click "Create API Key"
+4. Copy the key and add it to your `.env` file
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## 📄 License
+
+MIT License - see LICENSE file for details
+
+## 🆘 Support
+
+- **Documentation**: Check the `RAILWAY_DEPLOYMENT.md` for detailed deployment instructions
+- **Issues**: Create an issue on GitHub
+- **Email**: Contact the SWAH AI team
+
+---
+
+**Built with ❤️ for SWAH premium rice products**
